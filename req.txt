@@ -1,0 +1,25 @@
+langchain 
+langchain-community 
+langgraph 
+google-generativeai 
+duckduckgo-search 
+tiktoken 
+langchain_google_genai
+ddgs 
+langdetect
+dotenv
+typing
+selenium
+pillow
+flask
+flask-socketio
+pypdf
+faiss-cpu
+
+python -m pip install google-search-results
+
+streamlit
+serpapi
+agno
+
+python -m streamlit run test.py
